@@ -1,5 +1,7 @@
 # Ex06 BMI Calculator
 ## Date:
+8.12.2026
+
 
 ## AIM
 To create a BMI calculator using React Router 
