@@ -1,0 +1,17 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #e8e0f5, #fce8ed, #e5eaf8);
+  color: #48405e;
+}
+
+button,
+input {
+  font-family: inherit;
+}

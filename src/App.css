@@ -1,0 +1,133 @@
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 410px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 35px;
+  border-radius: 28px;
+  box-shadow: 0 20px 60px rgba(75, 70, 100, 0.12);
+  border: 1px solid white;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.emoji {
+  font-size: 35px;
+  color: #a18cd1;
+}
+
+.header h1 {
+  font-size: 29px;
+  color: #48405e;
+  margin: 10px 0;
+}
+
+.header p {
+  color: #9690a5;
+  font-size: 13px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  color: #625b77;
+  font-size: 14px;
+  margin-bottom: 9px;
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #e5e0ef;
+  border-radius: 13px;
+  background: #faf9fd;
+  outline: none;
+  font-size: 16px;
+  color: #514966;
+}
+
+.input-group input:focus {
+  border-color: #a18cd1;
+  box-shadow: 0 0 0 3px rgba(161, 140, 209, 0.12);
+}
+
+.calculate {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #a18cd1, #c2a6df);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.calculate:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(161, 140, 209, 0.3);
+}
+
+.reset {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid #e5e0ef;
+  border-radius: 13px;
+  background: white;
+  color: #807695;
+  cursor: pointer;
+}
+
+.result {
+  text-align: center;
+  margin-top: 25px;
+  padding: 22px;
+  border-radius: 18px;
+  background: #f3effa;
+  color: #65577e;
+}
+
+.result p {
+  font-size: 14px;
+}
+
+.result h2 {
+  font-size: 42px;
+  margin: 8px;
+  color: #9076bc;
+}
+
+.result span {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.footer {
+  text-align: center;
+  color: #aaa2b7;
+  font-size: 11px;
+  margin-top: 25px;
+}
+
+@media (max-width: 480px) {
+  .calculator {
+    padding: 25px;
+  }
+}
